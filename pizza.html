@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Pizza</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <style>
+        .bg-header {
+            background-image: url('gambar pizza.jpeg');
+            background-size: cover;
+        }
+
+        .bg-shadow {
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+
+
+        @font-face {
+            font-family: 'Playball';
+            src: url('Playball-Regular.ttf');
+        }
+
+        .playball {
+            font-family: Playball;
+        }
+    </style>
+
+    <!-- Header mulai-->
+    <div class="w-full h-dvh bg-header">
+        <div class="bg-shadow w-full h-full">
+            <!-- navbar mulai -->
+            <div class="w-full flex items-center gap-10 p-8 justify-between">
+                <!--logo mulai-->
+                <img src="logo pizza.png" alt="logo pizza" class="w-38 h-38 rounded-full">
+                <!--menu -->
+                <div class="text-white text-2xl font-semibold flex flex-warp gap-16 justify-center">
+                    <span class="hover:text-yellow-400 transition-colors duration-300 cursor-pointer">Menu</span>
+                    <span class="hover:text-yellow-400 transition-colors duration-300 cursor-pointer">Catering Menu</span>
+                    <span class="hover:text-yellow-400 transition-colors duration-300 cursor-pointer">Contact</span>
+                    <span class="hover:text-yellow-400 transition-colors duration-300 cursor-pointer">Hiring</span>
+                </div>
+                <!--sosmed-->
+                <div class="flex gap-5 justify-center">
+                    <span>
+                        <svg width="32" height="32" viewBox="0 0 448 512" fill="white"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <rect width="448" height="512" rx="100" fill="#E1306C" />
+                            <path
+                                d="M224 144c-44.2 0-80 35.8-80 80s35.8 80 80 80 80-35.8 80-80-35.8-80-80-80zm0 132c-28.7 0-52-23.3-52-52s23.3-52 52-52 52 23.3 52 52-23.3 52-52 52zm85-136c0 10.5-8.5 19-19 19s-19-8.5-19-19 8.5-19 19-19 19 8.5 19 19zm76 27.2c-1.7-35.3-9.9-66.7-36.2-92.9S316.1 17.7 280.8 16C245.5 14.3 202.5 14.3 167.2 16 131.9 17.7 100.5 25.9 74.2 52.2 47.9 78.5 39.7 109.9 38 145.2 36.3 180.5 36.3 223.5 38 258.8c1.7 35.3 9.9 66.7 36.2 92.9s57.6 34.5 92.9 36.2c35.3 1.7 78.3 1.7 113.6 0 35.3-1.7 66.7-9.9 92.9-36.2s34.5-57.6 36.2-92.9c1.7-35.3 1.7-78.3 0-113.6zM398.8 388c-7.8 19.6-22.9 34.7-42.5 42.5-29.4 11.7-99.2 9-132.3 9s-102.9 2.6-132.3-9c-19.6-7.8-34.7-22.9-42.5-42.5-11.7-29.4-9-99.2-9-132.3s-2.6-102.9 9-132.3c7.8-19.6 22.9-34.7 42.5-42.5 29.4-11.7 99.2-9 132.3-9s102.9-2.6 132.3 9c19.6 7.8 34.7 22.9 42.5 42.5 11.7 29.4 9 99.2 9 132.3s2.6 102.9-9 132.3z" />
+                        </svg>
+                    </span>
+                    <span>
+                        <svg width="32" height="32" viewBox="0 0 448 512" fill="white"
+                            xmlns="http://www.w3.org/2000/svg" fill="#ffffff">
+                            <rect width="448" height="512" rx="100" fill="#5865F2" />
+                            <path
+                                d="M60.104 4.552A58.538 58.538 0 0 0 46.852.8a41.194 41.194 0 0 0-1.969 4.038 55.185 55.185 0 0 0-16.764 0A41.19 41.19 0 0 0 26.15.8a58.5 58.5 0 0 0-13.248 3.752 61.637 61.637 0 0 0-9.63 45.938 58.997 58.997 0 0 0 17.85 5.63 43.573 43.573 0 0 0 3.69-5.977 37.856 37.856 0 0 1-5.837-2.805c.49-.365.967-.748 1.43-1.146a43.796 43.796 0 0 0 37.49 0c.464.398.94.78 1.43 1.146a37.848 37.848 0 0 1-5.835 2.805 43.49 43.49 0 0 0 3.688 5.977 58.96 58.96 0 0 0 17.852-5.63 61.629 61.629 0 0 0-9.63-45.938zM23.725 37.172c-3.477 0-6.312-3.185-6.312-7.104 0-3.92 2.807-7.105 6.312-7.105s6.328 3.185 6.312 7.105c0 3.92-2.807 7.104-6.312 7.104zm23.55 0c-3.477 0-6.312-3.185-6.312-7.104 0-3.92 2.807-7.105 6.312-7.105s6.328 3.185 6.312 7.105c0 3.92-2.807 7.104-6.312 7.104z" />
+                        </svg>
+                    </span>
+                </div>
+
+            </div>
+            <!--navbar selesai-->
+
+            <!--title mulai-->
+            <div class="w-full flex justify-center items-center gap-12">
+                <div class="flex flex-col items-center">
+                    <div class="playball text-[120px] text-amber-100 font-bold">
+                        PIZZA 505
+                    </div>
+                    <div class="text-[50px] text-white font-bold">
+                        DONE RIGHT
+                    </div>
+                </div>
+            </div>
+            <!--title selesai-->
+        </div>
+    </div>
+    <!-- Header selesai-->
+
+    <!--launch spesial mulai-->
+    <div class="w-full bg-white px-5 py-10 flex flex-col md:flex-row justify-center gap-8">
+        <!-- bagian teks mulai-->
+        <div class="w-full md:w-1/2 text-center p-5 flex flex-col gap-5">
+            <div class="text-red-600 text-6xl playball">
+                LAUNCH SPECIALS
+            </div>
+
+            <strong>
+                2 potong pizza dengan topping nanas dengan irisan daun bawang bombay,
+                Dengan Es Teh anget Rp 55.000
+            </strong>
+            <span>
+                pajak 50%(tambahan soft drink api)
+            </span>
+
+            <strong>
+                2 potong pizza dengan topping tomat dengan irisan daun bawang bombay,
+                Dengan Es Teh anget Rp 55.000
+            </strong>
+            <span>
+                pajak 50%(tambahan soft drink api)
+            </span>
+
+            <strong>
+                2 potong pizza dengan topping jagung dengan irisan daun bawang bombay,
+                Dengan Es Teh anget Rp 55.000
+            </strong>
+            <span>
+                pajak 50%(tambahan soft drink api)
+            </span>
+        </div>
+        <!-- bagian teks selesai-->
+
+        <!-- bagian gambar mulai-->
+        <div class="w-full md:w-1/2 text-center p-5 flex justify-center">
+            <img src="special-lunch.jpeg" alt="special launch" class="size-96 rounded-full">
+        </div>
+        <!-- bagian gambar selesai-->
+    </div>
+    <!--launch spesial selesai-->
+
+    <!--about us dimulai-->
+    <div class="w-full h-[700px] flex justify-center items-center relative overflow-hidden">
+        <img src="about-us.jpeg" alt="about us" class="brightness-40  absolute inset-0 w-full h-full object-cover z-0">
+        <div class="w-full flex justify-center items-center gap-12 absolute z-10">
+            <div class="flex flex-col items-center">
+                <div class="playball text-[60px] text-white flex items-center  z-10 mb-5">
+                    ABOUT US
+                </div>
+                <div class="text-white text-2xl font-semibold flex justify-center items-center z-10 mt-5">
+                    pizza kami dibuat oleh koki profesional yang telah berpengalaman dan terpercaya
+                </div>
+            </div>
+        </div>
+    </div> <!-- <-- tutup di sini -->
+
+    <!--jadwal dimulai-->
+    <div class="w-full py-20 px-15 bg-white flex flex-col items-center">
+        <div class="text-red-600 text-6xl playball mb-12">
+            Hours
+        </div>
+        <div class="w-full flex flex-col md:flex-row justify-between items-center">
+            <div class="flex flex-col items-center">
+                <span class="font-bold uppercase tracking-widest text-gray-800 mb-1">Senin - Jumat</span>
+                <span class="font-extrabold text-2xl text-gray-900">10:00 - 21:00</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <span class="font-bold uppercase tracking-widest text-gray-800 mb-1">Friday</span>
+                <span class="font-extrabold text-2xl text-gray-900">13:00 - 23:00</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <span class="font-bold uppercase tracking-widest text-gray-800 mb-1">Sabtu-Minggu</span>
+                <span class="font-extrabold text-2xl text-gray-900">TUTUP</span>
+            </div>
+        </div>
+    </div>
+    <!--jadwal selesai-->
+
+    <!--footer mulai-->
+    <!-- Follow Us mulai-->
+<div class="w-full bg-black text-white py-20 flex flex-col items-center gap-10 relative overflow-hidden">
+<img src="follow-us.jpeg" alt="follow kita" class="brightness-40  absolute inset-0 w-full h-full object-cover z-0">
+    <div class="text-5xl playball text-red-500 z-10">Follow Us</div>
+    <div class="text-lg text-center max-w-xl px-5 z-10">
+        tetap ikutin sosmed kami untuk menu baru perubahan jadwal dan behind the scene pembuatan pizza!
+    </div>
+</div>
+    <!--follow us selesai-->
+    <footer class="w-full bg-red-800 text-white py-5 text-center">
+        <p>&copy; 2023 Toko Pizza. All rights reserved.</p>
+        <p>Designed by olongAkuPusing</p>
+    </footer>
+    <!--footer selesai-->
+</body>
+
+</html>
